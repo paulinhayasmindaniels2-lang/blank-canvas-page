@@ -139,10 +139,10 @@ function LoginComponent() {
           <div className="absolute inset-0 bg-black/60" />
           <div className="relative flex h-full flex-col items-start justify-end p-12">
             <blockquote className="max-w-md space-y-3">
-              <p className="headline-serif text-2xl leading-snug text-background">
+              <p className="headline-serif headline-on-image text-2xl leading-snug">
                 "O jornalismo é a primeira versão da história — escrita com pressa, mas com verdade."
               </p>
-              <p className="text-sm text-background/80">
+              <p className="text-sm text-white/85 [text-shadow:0_1px_3px_rgba(0,0,0,0.9)]">
                 — Redação Ember.News
               </p>
             </blockquote>

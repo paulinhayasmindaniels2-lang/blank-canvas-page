@@ -242,20 +242,21 @@ function Index() {
                   decoding="async"
                   className="h-[420px] w-full object-cover transition-transform duration-700 group-hover:scale-[1.02] sm:h-[520px] lg:h-full lg:min-h-[560px]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/55 to-black/10" />
+                <div className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-black/85 via-black/45 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 flex flex-col gap-4 p-6 text-white sm:p-8 lg:p-10">
                   <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-primary px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary-foreground">
                     <Flame className="size-3.5" /> Destaque
                   </span>
-                  <h2 className="headline-serif text-3xl leading-[1.1] text-white sm:text-4xl lg:text-5xl xl:text-6xl">
+                  <h2 className="headline-serif headline-on-image text-3xl leading-[1.1] sm:text-4xl lg:text-5xl xl:text-6xl">
                     {featured.title}
                   </h2>
-                  <p className="max-w-2xl text-sm leading-relaxed text-white/80 sm:text-base lg:text-lg">
+                  <p className="max-w-2xl text-sm leading-relaxed text-white/90 [text-shadow:0_1px_3px_rgba(0,0,0,0.9)] sm:text-base lg:text-lg">
                     {featured.excerpt}
                   </p>
-                  <div className="flex items-center gap-3 text-xs font-medium uppercase tracking-wide text-white/60">
+                  <div className="flex items-center gap-3 text-xs font-semibold uppercase tracking-wide text-white/85 [text-shadow:0_1px_3px_rgba(0,0,0,0.9)]">
                     <span>{featured.author}</span>
-                    <span className="size-1 rounded-full bg-white/40" />
+                    <span className="size-1 rounded-full bg-white/60" />
                     <span className="inline-flex items-center gap-1">
                       <Clock className="size-3" /> {featured.readMinutes} min
                     </span>
